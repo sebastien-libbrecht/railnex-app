@@ -6,7 +6,7 @@ Dessiner un réseau ferroviaire miniature, puis y faire circuler des trains. App
 
 **[Télécharger la dernière version](https://github.com/sebastien-libbrecht/railnex-app/releases/latest)** (macOS 13.3 ou plus récent, Apple Silicon et Intel)
 
-> Simulation uniquement : Railnex ne commande pas encore de vrai matériel.
+> Simulation complète. La connexion à une Digikeijs DR5000 par le réseau est **expérimentale** : elle n'a pas encore été essayée sur l'appareil réel. Gardez toujours un moyen de couper le courant de la voie à la main.
 
 ## Installer
 
